@@ -87,7 +87,7 @@ export default function FloatingNav() {
         <div className="flex items-center">
           <Link to="/" className="flex items-center gap-2.5" aria-label="Doggie Dips and Chips Home">
             <img src={`${import.meta.env.BASE_URL}logo.png`} alt="Doggie Dips and Chips Emblem" className="w-9 h-9 md:w-11 md:h-11 object-contain" />
-            <img src={`${import.meta.env.BASE_URL}pet-aura-wordmark.png`} alt="Doggie Dips and Chips" className="h-5 md:h-7 w-auto object-contain" />
+            <span className="font-black text-[#1A1A1A] text-sm md:text-base tracking-tight whitespace-nowrap">Doggie Dips and Chips</span>
           </Link>
         </div>
 

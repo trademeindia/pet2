@@ -255,11 +255,7 @@ export function HoverFooter() {
                 alt="Doggie Dips and Chips Emblem"
                 className="w-11 h-11 object-contain transform group-hover:rotate-6 transition-transform duration-300"
               />
-              <img
-                src={`${import.meta.env.BASE_URL}pet-aura-wordmark-dark.png`}
-                alt="Doggie Dips and Chips"
-                className="h-7 w-auto object-contain"
-              />
+              <span className="font-black text-white text-lg tracking-tight whitespace-nowrap">Doggie Dips and Chips</span>
             </Link>
             <p className="text-white/40 text-sm leading-relaxed font-medium max-w-[260px]">
               Your neighborhood pet store in Loveland, CO. Self-service bathing, nail trimming,
