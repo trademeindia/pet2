@@ -6,7 +6,7 @@ const testimonials = [
     id: 1,
     name: 'Sarah Mitchell',
     pet: 'Bella (Golden Retriever)',
-    text: "The difference in Bella's energy levels was almost instant. She's back to her playful self after years of slow movement.",
+    text: "The self-service bath made bathing Bella so much easier — the elevator tub is a game changer.",
     img: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=200',
     color: '#FF6B6B'
   },
@@ -14,7 +14,7 @@ const testimonials = [
     id: 2,
     name: 'James Wilson',
     pet: 'Cooper (Beagle)',
-    text: "Purity matters. Knowing there are no synthetic fillers gives me complete peace of mind.",
+    text: "Quick nail trims with no appointment needed. Cooper is always happy to visit.",
     img: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=200',
     color: '#4ECDC4'
   },
@@ -22,7 +22,7 @@ const testimonials = [
     id: 3,
     name: 'Emily Chen',
     pet: 'Luna (Siamese Cat)',
-    text: "Finally, a supplement she actually loves. Her coat has never looked this vibrant and healthy.",
+    text: "Great cat food selection — Luna loves the treats we found here.",
     img: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=200',
     color: '#FFE66D'
   },
@@ -30,7 +30,7 @@ const testimonials = [
     id: 4,
     name: 'Michael Ross',
     pet: 'Duke (German Shepherd)',
-    text: "Highly recommend for any working breed. The focus and agility Duke has now is remarkable.",
+    text: "The bakery treats are Duke's favorite. Fresh baked and made with real ingredients.",
     img: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200',
     color: '#FF6B6B'
   },
@@ -38,7 +38,7 @@ const testimonials = [
     id: 5,
     name: 'Olivia Thorne',
     pet: 'Milo (French Bulldog)',
-    text: "The digestion issues we struggled with for months vanished in weeks. A total game changer.",
+    text: "Friendly staff and great selection of toys and supplies. We come here every month.",
     img: 'https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?auto=format&fit=crop&q=80&w=200',
     color: '#4ECDC4'
   }
@@ -58,8 +58,8 @@ export default function WallOfLoveSection() {
             Wall <br /> <span className="text-[var(--primary)] italic">Of Love.</span>
           </h2>
           <p className="text-xl text-gray-500 max-w-xl mx-auto font-medium">
-            Join thousands of pet parents who have transformed their
-            companion's lives with Pet Aura.
+            Join pet parents in Loveland who trust Doggie Dips and Chips for
+            food, treats, bathing, and supplies.
           </p>
         </div>
 

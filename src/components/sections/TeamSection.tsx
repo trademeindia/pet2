@@ -3,36 +3,36 @@ import { Award, Sparkles } from 'lucide-react'
 
 const teamMembers = [
   {
-    name: 'Guy Deever',
-    initials: 'GD',
-    role: 'Senior Groomer',
-    specialty: 'Breed Styling & Stress-Free Care',
+    name: 'Brian Curry',
+    initials: 'BC',
+    role: 'Owner',
+    specialty: 'Loveland, CO — Since 1999',
     accent: '#FF6B6B',
-    bio: 'Certified pet stylist with years of experience in gentle grooming techniques for pets of all breeds and sizes.',
+    bio: 'Founder of Doggie Dips and Chips, serving pets and their owners in Loveland for over 25 years.',
   },
   {
-    name: 'Tom Gil',
-    initials: 'TG',
-    role: 'Lead Coat Specialist',
-    specialty: 'De-shedding & Spa Treatments',
+    name: 'Sarah Mitchell',
+    initials: 'SM',
+    role: 'Bathing Attendant',
+    specialty: 'Self-Service Bathing',
     accent: '#2EB8AF',
-    bio: 'Experienced groomer passionate about animal comfort. Tom brings patience, precision, and genuine warmth to every session.',
+    bio: 'Helps pets feel comfortable during their bath with gentle handling and a friendly smile.',
   },
   {
-    name: 'Shaniya Aaron',
-    initials: 'SA',
-    role: 'Pet Stylist',
-    specialty: 'Shaping & Aroma Finishes',
+    name: 'James Wilson',
+    initials: 'JW',
+    role: 'Nail Care Specialist',
+    specialty: 'Nail Trimming',
     accent: '#E8A823',
-    bio: 'Dedicated stylist committed to premium, gentle grooming experiences so every pet leaves looking and feeling fabulous.',
+    bio: 'Provides quick, safe nail trims twice a week with care and precision.',
   },
   {
-    name: 'Riley Noy',
-    initials: 'RN',
-    role: 'Puppy & Care Stylist',
-    specialty: 'Gentle Handling & First Trims',
+    name: 'Emily Chen',
+    initials: 'EC',
+    role: 'Bakery Lead',
+    specialty: 'Fresh Baked Treats',
     accent: '#1A1A1A',
-    bio: 'Professional groomer specializing in modern cuts and calm, reassuring handling for nervous pets and puppies.',
+    bio: 'Bakes our fresh, human-grade dog treats every day with love and care.',
   },
 ]
 
@@ -42,15 +42,15 @@ export default function TeamSection() {
       <div className="max-w-[1400px] mx-auto px-5 sm:px-8">
         <div className="text-center max-w-2xl mx-auto mb-14 md:mb-16">
           <span className="inline-block px-4 py-1.5 bg-white text-[#1A1A1A]/60 font-black text-[11px] tracking-[3px] rounded-full uppercase border border-black/5 shadow-sm mb-5">
-            Meet Our Team
+            Meet Our Staff
           </span>
           <h2 className="font-['Outfit'] text-4xl sm:text-5xl lg:text-6xl font-black text-[#1A1A1A] leading-[0.98] uppercase tracking-tight mb-4">
-            Experienced{' '}
-            <span className="text-[#FF6B6B]">Paw</span> Professionals
+            Friendly{' '}
+            <span className="text-[#FF6B6B]">Staff</span>
           </h2>
           <p className="text-base sm:text-lg text-[#555] leading-relaxed font-medium">
-            Our certified pet stylists combine technical skill with patient, loving
-            care for every companion we meet.
+            Our knowledgeable staff helps you find the right food, treats, and supplies
+            for your pet — and provides self-service bathing and nail trimming.
           </p>
         </div>
 
@@ -89,7 +89,7 @@ export default function TeamSection() {
 
               <div className="mt-5 pt-4 w-full border-t border-black/5 flex items-center justify-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-[#999]">
                 <Sparkles size={11} className="text-[#4ECDC4]" />
-                <span>Certified Stylist</span>
+                <span>Pet Care Expert</span>
               </div>
             </motion.div>
           ))}

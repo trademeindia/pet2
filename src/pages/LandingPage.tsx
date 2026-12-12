@@ -94,12 +94,13 @@ export default function LandingPage() {
         </div>
 
         <div className="hero-content">
-          <span className="subtitle">Pet Aura · Bengaluru</span>
+          <span className="subtitle">Doggie Dips and Chips · Loveland, CO</span>
           <h1>
-            Give Your Pet the <span className="text-[var(--primary)]">Royal</span> Treatment
+            Everything Your <span className="text-[var(--primary)]">Pet Needs</span>
           </h1>
           <p>
-            Expert, stress-free grooming tailored for every breed and size—right at your doorstep or studio.
+            Self-service bathing, nail trimming, dog food and treats, cat products, bakery treats, toys,
+            and more — serving pets and their owners since 1999.
           </p>
           <div className="hero-buttons">
             <a
@@ -110,10 +111,10 @@ export default function LandingPage() {
               }}
               className="btn btn-primary no-underline flex items-center gap-2"
             >
-              See Services
+              See Offerings
               <ArrowRight size={18} />
             </a>
-            <a href="tel:+918618406311" className="btn btn-secondary no-underline">
+            <a href="tel:+19704611109" className="btn btn-secondary no-underline">
               <Phone size={17} />
               Call Now
             </a>

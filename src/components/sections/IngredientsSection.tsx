@@ -2,30 +2,30 @@ import { motion } from 'framer-motion'
 
 const ingredients = [
   {
-    name: 'Certified Stylists',
-    title: 'Professional Grooming Experts',
-    desc: 'Certified professionals who combine skill, care, and a true love for animals.',
+    name: 'Dog Food',
+    title: 'Nutrition for Every Dog',
+    desc: 'Dry, canned, freeze-dried, dehydrated, and raw food — free of corn, wheat, soy, and animal by-products.',
     src: 'https://images.unsplash.com/photo-1552053738261-2105067597d7?auto=format&fit=crop&q=80&w=600',
     color: '#FF6B6B'
   },
   {
-    name: 'Hypoallergenic Products',
-    title: 'Premium, Safe Products',
-    desc: 'Premium, hypoallergenic shampoos and gentle products for your pet\'s skin and coat.',
+    name: 'Cat Products',
+    title: 'Everything for Cats',
+    desc: 'Food, treats, litter, and toys for kittens, seniors, and cats with food allergies.',
     src: 'https://images.unsplash.com/photo-1596695505730-3602d9739761?auto=format&fit=crop&q=80&w=600',
     color: '#4ECDC4'
   },
   {
-    name: '1-on-1 Attention',
-    title: 'Personalized Care',
-    desc: 'No cages or crowded salons—your pet gets calm, personalized care from start to finish.',
+    name: 'Bakery Treats',
+    title: 'Fresh Baked Goodness',
+    desc: 'Human-grade dog treats with no corn, soy, wheat, preservatives, sugar, salt, or artificial flavors.',
     src: 'https://images.unsplash.com/photo-1583511655458-319e0701237d?auto=format&fit=crop&q=80&w=600',
     color: '#FFE66D'
   },
   {
-    name: 'Stress-Free Environment',
-    title: 'Safe & Welcoming Space',
-    desc: 'A safe and welcoming environment where your furry friends receive top-notch care.',
+    name: 'Supplies',
+    title: 'Toys, Apparel & More',
+    desc: 'Toys, apparel, supplements, and grooming supplies for your pet.',
     src: 'https://images.unsplash.com/photo-1551963753-eb9937e96537?auto=format&fit=crop&q=80&w=600',
     color: '#1A1A1A'
   }
@@ -41,11 +41,11 @@ export default function IngredientsSection() {
               Our Commitment
             </span>
             <h2 className="text-4xl md:text-8xl font-black leading-[0.9] uppercase font-['Outfit']">
-              Expert <br /> <span className="text-[#FF6B6B]">Pet Care.</span>
+              Quality <br /> <span className="text-[#FF6B6B]">Pet Supplies.</span>
             </h2>
           </div>
           <p className="text-base md:text-xl text-white/50 max-w-md font-medium leading-relaxed text-center lg:text-left">
-            We believe every pet deserves expert, stress-free grooming that keeps them clean, healthy, and happy.
+            Everything your pet needs — food, treats, toys, and supplies — in Loveland, CO since 1999.
           </p>
         </div>
       </div>

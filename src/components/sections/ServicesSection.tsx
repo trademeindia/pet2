@@ -14,10 +14,10 @@ import { Link } from 'react-router-dom'
 import { services, pexelsUrl, type FilterKey } from '../../lib/services'
 
 const FILTERS: { key: FilterKey; label: string }[] = [
-  { key: 'all', label: 'All Packages' },
-  { key: 'bath', label: 'Bath & Spa' },
-  { key: 'trim', label: 'Trim & Styling' },
-  { key: 'puppy', label: 'Puppy Care' },
+  { key: 'all', label: 'All Offerings' },
+  { key: 'bath', label: 'Bathing' },
+  { key: 'trim', label: 'Nail Care' },
+  { key: 'puppy', label: 'Pet Supplies' },
 ]
 
 const CARD_STYLES: Record<
@@ -80,20 +80,20 @@ export default function ServicesSection() {
               <PawPrint size={13} className="text-white" />
             </span>
             <span className="text-[#1A1A1A] font-black text-[10px] sm:text-[11px] tracking-[2.5px] sm:tracking-[3px] uppercase">
-              Royal Grooming Services
+              Our Offerings
             </span>
           </div>
 
           <h2 className="font-['Outfit'] text-4xl sm:text-6xl lg:text-7xl font-black text-[#1A1A1A] leading-[0.95] tracking-tight uppercase mb-4 sm:mb-5">
-            Pamper Your{' '}
+            Everything Your{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FF6B6B] via-[#E8A823] to-[#2EB8AF]">
-              Fur Baby
+              Pet Needs
             </span>
           </h2>
 
           <p className="text-sm sm:text-base lg:text-lg text-[#555] leading-relaxed font-medium px-2">
-            Cage-free, 1-on-1 grooming crafted for every breed and size across Bengaluru.
-            Transparent pricing with zero hidden add-ons.
+            Self-service bathing, nail trimming, dog food and treats, cat products,
+            bakery treats, toys, and apparel — serving pets and their owners since 1999.
           </p>
 
           {/* Interactive Filter Tabs */}
@@ -155,7 +155,7 @@ export default function ServicesSection() {
                 <div className="relative h-52 sm:h-48 lg:h-52 w-full overflow-hidden bg-[#E9ECEF]">
                   <img
                     src={pexelsUrl(service.images.main, 800, 560)}
-                    alt={`${service.name} — ${service.tag} grooming at Pet Aura`}
+                    alt={`${service.name} — ${service.tag} at Doggie Dips and Chips`}
                     loading="lazy"
                     decoding="async"
                     className="h-full w-full object-cover transition-transform duration-[900ms] ease-out group-hover:scale-[1.06]"
@@ -289,9 +289,9 @@ export default function ServicesSection() {
                       />
                     </Link>
                     <a
-                      href="tel:+918618406311"
+                      href="tel:+19704611109"
                       aria-label={`Call to book ${service.name}`}
-                      title="Call +91 861 840 6311"
+                      title="Call +1 970 461 1109"
                       className="w-11 h-11 rounded-xl bg-[#F3F4F6] hover:bg-[#1A1A1A] text-[#1A1A1A] hover:text-white flex items-center justify-center transition-colors flex-shrink-0"
                     >
                       <Phone size={16} />
@@ -322,7 +322,7 @@ export default function ServicesSection() {
           <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-7 sm:gap-8 text-center lg:text-left">
             <div className="max-w-2xl space-y-3 sm:space-y-4">
               <div className="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 sm:gap-2.5">
-                {['100% Cage-Free', 'Certified Stylists', 'Doorstep & Studio'].map(
+                {['Since 1999', 'Self-Service Bathing', 'Loveland, CO'].map(
                   (pill) => (
                     <span
                       key={pill}
@@ -336,22 +336,22 @@ export default function ServicesSection() {
               </div>
 
               <h3 className="font-['Outfit'] text-2xl sm:text-4xl lg:text-[2.6rem] font-black text-white leading-[1.05] tracking-tight">
-                Ready to Give Your Pet{' '}
-                <span className="text-[#FF6B6B]">The Royal Treatment?</span>
+                Find Everything Your{' '}
+                <span className="text-[#FF6B6B]">Pet Needs</span>
               </h3>
               <p className="text-white/65 text-sm sm:text-base leading-relaxed font-medium">
-                Book an appointment today in Bengaluru and let our certified stylists
-                pamper your companion with stress-free, loving care.
+                Stop by Doggie Dips and Chips in Loveland, CO for self-service bathing,
+                nail trimming, quality food, treats, and supplies your pet will love.
               </p>
             </div>
 
             <div className="flex flex-col sm:flex-row items-center gap-3 w-full lg:w-auto flex-shrink-0">
               <a
-                href="tel:+918618406311"
+                href="tel:+19704611109"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-[#FF6B6B] hover:bg-[#ff5252] text-white font-black text-sm uppercase tracking-wider shadow-[0_10px_30px_rgba(255,107,107,0.4)] hover:scale-[1.02] transition-all no-underline whitespace-nowrap"
               >
                 <Phone size={18} />
-                <span>+91 861 840 6311</span>
+                <span>+1 970 461 1109</span>
               </a>
               <Link
                 to="/store"

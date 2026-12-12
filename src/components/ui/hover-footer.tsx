@@ -169,8 +169,8 @@ export function HoverFooter() {
       links: [
         { label: "Home", href: "/" },
         { label: "About", href: "/#about" },
-        { label: "Services", href: "/#services" },
-        { label: "Contact us", href: "/#contact" },
+        { label: "Offerings", href: "/#services" },
+        { label: "Contact", href: "/#contact" },
         { label: "Terms & Conditions", href: "/#terms" },
         { label: "Privacy Policy", href: "/#privacy" },
         { label: "Refund Policy", href: "/#refund" },
@@ -191,17 +191,17 @@ export function HoverFooter() {
   const contactInfo = [
     {
       icon: <Mail size={16} className="text-[#FF6B6B]" />,
-      text: "contact@petaura.care",
-      href: "mailto:contact@petaura.care",
+      text: "info@doggiedipsandchips.com",
+      href: "mailto:info@doggiedipsandchips.com",
     },
     {
       icon: <Phone size={16} className="text-[#FF6B6B]" />,
-      text: "+91 861 840 6311",
-      href: "tel:+918618406311",
+      text: "(970) 461-1109",
+      href: "tel:+19704611109",
     },
     {
       icon: <MapPin size={16} className="text-[#FF6B6B]" />,
-      text: "HM World City Rd, Royal LakeFront Phase-3 North, JP Nagar 9th Phase, J. P. Nagar, Bengaluru, Kothnur, Karnataka 560108",
+      text: "265 E. 29th St. Unit C, Loveland, CO 80538",
     },
   ];
 
@@ -249,24 +249,25 @@ export function HoverFooter() {
 
           {/* Brand column */}
           <div className="col-span-2 sm:col-span-2 md:col-span-1 space-y-6">
-            <Link to="/" className="inline-flex items-center gap-3 group no-underline" aria-label="Pet Aura Home">
+            <Link to="/" className="inline-flex items-center gap-3 group no-underline" aria-label="Doggie Dips and Chips Home">
               <img
                 src={`${import.meta.env.BASE_URL}logo-dark.png`}
-                alt="Pet Aura Emblem"
+                alt="Doggie Dips and Chips Emblem"
                 className="w-11 h-11 object-contain transform group-hover:rotate-6 transition-transform duration-300"
               />
               <img
                 src={`${import.meta.env.BASE_URL}pet-aura-wordmark-dark.png`}
-                alt="Pet Aura"
+                alt="Doggie Dips and Chips"
                 className="h-7 w-auto object-contain"
               />
             </Link>
             <p className="text-white/40 text-sm leading-relaxed font-medium max-w-[260px]">
-              Professional pet grooming services in Bengaluru. Expert, stress-free grooming that keeps pets clean, healthy, and well-groomed.
+              Your neighborhood pet store in Loveland, CO. Self-service bathing, nail trimming,
+              dog food, treats, toys, and supplies since 1999.
             </p>
             <div className="flex items-center space-x-2 text-[#FF6B6B] text-[10px] font-bold uppercase tracking-[0.2em]">
               <Heart size={12} fill="currentColor" />
-              <span>Compassionate Care for Your Beloved Pets</span>
+              <span>Quality Pet Supplies in Loveland, CO</span>
             </div>
           </div>
 
@@ -350,7 +351,7 @@ export function HoverFooter() {
             {/* Copyright */}
             <div className="flex flex-col items-center sm:items-end gap-1.5">
               <p className="text-white/30 font-semibold tracking-tight text-xs text-center sm:text-right">
-                &copy; {new Date().getFullYear()} Pet Aura. Compassionate Care for Your Beloved Pets.
+                &copy; {new Date().getFullYear()} Doggie Dips and Chips. Quality Pet Supplies in Loveland, CO.
               </p>
               <p className="text-white/20 font-bold tracking-widest text-[9px] uppercase text-center sm:text-right">
                 designed by Digital Doctors.
@@ -363,7 +364,7 @@ export function HoverFooter() {
       {/* ── Decorative text hover effect (desktop only) ── */}
       <div className="hidden lg:flex relative z-0 w-full pointer-events-none select-none justify-center items-center pb-8 pt-4">
         <div className="w-full max-w-[90%] md:max-w-5xl pointer-events-auto transition-opacity duration-500">
-          <TextHoverEffect text="PET AURA" className="z-10" />
+          <TextHoverEffect text="DOGGIE DIPS AND CHIPS" className="z-10" />
         </div>
       </div>
 

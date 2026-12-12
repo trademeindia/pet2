@@ -14,24 +14,24 @@ interface Step {
 const STORY_STEPS: Step[] = [
   {
     tag: "Our Story",
-    title: "PAMPERING PETS WITH PASSION & STYLE",
-    description: "At Pet Aura, we believe grooming is more than just a haircut—it's a spa day for your best friend. Our certified pet stylists use premium, hypoallergenic shampoos and gentle handling techniques.",
+    title: "SERVING PETS SINCE 1999",
+    description: "Doggie Dips and Chips has been a neighborhood pet store in Loveland, Colorado for over 25 years. We offer self-service bathing, nail trimming, dog food, cat products, bakery treats, toys, and supplies.",
     image: `${import.meta.env.BASE_URL}story-1.png`,
     accent: "from-[#FF6B6B] to-[#FF8E8E]",
     icon: Heart
   },
   {
-    tag: "Our Services",
-    title: "EXPERT CARE FOR EVERY BREED",
-    description: "From bathing and trimming to complete grooming packages, we offer stress-free grooming services for all breeds and sizes based in Bengaluru.",
+    tag: "Our Offerings",
+    title: "EVERYTHING YOUR PET NEEDS",
+    description: "From premium dog food and cat litter to fresh bakery treats, toys, apparel, and supplements — we carry quality products for dogs, cats, and all pets.",
     image: `${import.meta.env.BASE_URL}story-2.png`,
     accent: "from-[#4ECDC4] to-[#45B7AF]",
     icon: Shield
   },
   {
     tag: "Our Promise",
-    title: "CARE THAT GLOWS",
-    description: "More than grooming—it's a loving experience that leaves your pet looking and feeling their absolute best, every single time.",
+    title: "QUALITY YOU CAN TRUST",
+    description: "All our food and treats are free of corn, wheat, soy, and animal by-products. If we don't have it, we can probably special order it with no extra charge.",
     image: `${import.meta.env.BASE_URL}story-3.png`,
     accent: "from-[#FFD93D] to-[#FFC93C]",
     icon: Sparkles
@@ -124,7 +124,7 @@ const StoryContent = ({ step, index, scrollYProgress }: { step: Step, index: num
           whileTap={{ scale: 0.95 }}
           className={`inline-flex items-center gap-3 px-6 md:px-8 py-3 md:py-4 rounded-full bg-gradient-to-r ${step.accent} text-black font-black uppercase text-xs md:text-sm tracking-widest shadow-lg shadow-white/5 transition-all`}
         >
-          View Services
+          Visit Our Store
         </motion.button>
       </div>
     </motion.div>

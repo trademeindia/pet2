@@ -14,20 +14,20 @@ export default function ContactSection() {
   const contactInfo = [
     {
       icon: <MapPin size={20} className="text-[#FF6B6B]" />,
-      label: 'Studio Address',
-      text: 'HM World City Rd, Royal LakeFront Phase-3 North, JP Nagar 9th Phase, J. P. Nagar, Bengaluru, Kothnur, Karnataka 560108',
+      label: 'Store Address',
+      text: '265 E. 29th St. Unit C, Loveland, CO 80538',
     },
     {
       icon: <Mail size={20} className="text-[#2EB8AF]" />,
       label: 'Email Us',
-      text: 'contact@petaura.care',
-      href: 'mailto:contact@petaura.care',
+      text: 'info@doggiedipsandchips.com',
+      href: 'mailto:info@doggiedipsandchips.com',
     },
     {
       icon: <Phone size={20} className="text-[#E8A823]" />,
-      label: 'Call for Bookings',
-      text: '+91 861 840 6311',
-      href: 'tel:+918618406311',
+      label: 'Call for Questions',
+      text: '(970) 461-1109',
+      href: 'tel:+19704611109',
     },
   ]
 
@@ -54,8 +54,8 @@ export default function ContactSection() {
             Get in <span className="text-[#FF6B6B]">Touch</span>
           </h2>
           <p className="text-base sm:text-lg text-[#555] leading-relaxed font-medium">
-            Your pet&apos;s well-being is our priority. Reach out to schedule a
-            home or studio grooming session in Bengaluru.
+            Got questions about our products or services? Reach out — we&apos;re happy
+            to help you find what your pet needs.
           </p>
         </div>
 
@@ -94,13 +94,13 @@ export default function ContactSection() {
 
             <div className="p-6 rounded-[1.75rem] bg-[#1A1A1A] text-white">
               <p className="text-[11px] font-black uppercase tracking-[2px] text-[#FFE66D] mb-1.5">
-                Grooming Hours
+                Store Hours
               </p>
               <p className="font-['Outfit'] text-lg font-bold">
-                Monday – Sunday · 9:00 AM – 8:00 PM
+                Mon–Sat · 10:00 AM – 7:00 PM
               </p>
               <p className="text-xs text-white/60 mt-1 font-medium">
-                Same-week doorstep slots available across South Bengaluru.
+                Sunday · 11:00 AM – 5:00 PM · Loveland, CO
               </p>
             </div>
           </div>
@@ -116,8 +116,8 @@ export default function ContactSection() {
                   Message Received!
                 </h3>
                 <p className="text-sm sm:text-base text-[#666] max-w-md font-medium mb-6">
-                  Thank you for reaching out to Pet Aura. Our grooming coordinator
-                  will contact you shortly—or call us directly at +91 861 840 6311.
+                  Thank you for reaching out to Doggie Dips and Chips. We&apos;ll get
+                  back to you shortly—or call us directly at (970) 461-1109.
                 </p>
                 <button
                   type="button"
@@ -184,7 +184,7 @@ export default function ContactSection() {
                     </label>
                     <input
                       type="tel"
-                      placeholder="+91 98XXX XXXXX"
+                      placeholder="(970) XXX-XXXX"
                       value={formState.phone}
                       onChange={(e) =>
                         setFormState({ ...formState, phone: e.target.value })

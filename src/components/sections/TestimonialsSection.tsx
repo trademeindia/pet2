@@ -4,33 +4,33 @@ import { Quote, Star } from 'lucide-react'
 const testimonials = [
   {
     id: 1,
-    name: 'Ananya Rao',
-    pet: 'Coco · Golden Retriever',
-    service: 'Full Service',
-    location: 'JP Nagar, Bengaluru',
-    initials: 'AR',
+    name: 'Sarah Mitchell',
+    pet: 'Bella · Golden Retriever',
+    service: 'Self-Service Bath',
+    location: 'Loveland, CO',
+    initials: 'SM',
     accent: '#FF6B6B',
-    text: 'Coco used to tremble at traditional salons, but the Pet Aura team made her completely relaxed right at home. Her coat came out silky soft and smelling wonderful!',
+    text: 'The self-service bath was so easy — the elevator tub made it simple to bathe Bella, and the staff cleaned up everything afterward.',
   },
   {
     id: 2,
-    name: 'Rohan Mehta',
-    pet: 'Milo · Shih Tzu',
-    service: 'Minor Service',
-    location: 'Jayanagar, Bengaluru',
-    initials: 'RM',
+    name: 'James Wilson',
+    pet: 'Cooper · Beagle',
+    service: 'Nail Trimming',
+    location: 'Loveland, CO',
+    initials: 'JW',
     accent: '#2EB8AF',
-    text: 'Super punctual, hygienic, and gentle around Milo’s eyes and paws. The sanitary trim and ear cleaning were spotless—worth every rupee.',
+    text: 'Quick and safe nail trim — no appointment needed, and Cooper was in and out in minutes.',
   },
   {
     id: 3,
-    name: 'Priya Nair',
-    pet: 'Bruno · Beagle',
-    service: 'Spa / Quick Clean',
-    location: 'Bannerghatta Rd, Bengaluru',
-    initials: 'PN',
+    name: 'Emily Chen',
+    pet: 'Luna · Siamese Cat',
+    service: 'Cat Products',
+    location: 'Loveland, CO',
+    initials: 'EC',
     accent: '#E8A823',
-    text: 'The de-shedding treatment made a huge difference for Bruno. No cages, no rush, and he actually wagged his tail throughout the blow-dry!',
+    text: 'Great selection of cat food and litter. The staff always helps me find exactly what Luna needs.',
   },
 ]
 
@@ -40,13 +40,13 @@ export default function TestimonialsSection() {
       <div className="max-w-[1400px] mx-auto px-5 sm:px-8">
         <div className="text-center max-w-2xl mx-auto mb-14 md:mb-16">
           <span className="inline-block px-4 py-1.5 bg-[#4ECDC4]/12 text-[#2EB8AF] font-black text-[11px] tracking-[3px] rounded-full uppercase mb-5">
-            Real Stories
+            Happy Customers
           </span>
           <h2 className="font-['Outfit'] text-4xl sm:text-5xl lg:text-6xl font-black text-[#1A1A1A] leading-[0.98] uppercase tracking-tight mb-4">
-            Loved by <span className="text-[#FF6B6B]">Bengaluru</span> Pet Parents
+            Loved by <span className="text-[#FF6B6B]">Loveland</span> Pet Parents
           </h2>
           <p className="text-base sm:text-lg text-[#555] leading-relaxed font-medium">
-            Calm, cage-free sessions that dogs and pet parents look forward to every month.
+            Quality food, treats, and supplies for every pet in Loveland, CO.
           </p>
         </div>
 

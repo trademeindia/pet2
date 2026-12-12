@@ -15,15 +15,15 @@ export default function StorePage() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 sm:gap-8">
             <div className="max-w-2xl">
               <span className="font-black text-[11px] uppercase tracking-[0.2rem] text-[#FF6B6B] mb-3 sm:mb-4 block">
-                Our Services
+                Our Offerings
               </span>
               <h1 className="font-['Outfit'] font-black text-4xl sm:text-5xl lg:text-6xl xl:text-7xl text-[#1A1A1A] leading-[1.02] tracking-tight uppercase">
-                Professional Pet{' '}
-                <span className="text-[#FF6B6B]">Grooming Services</span>.
+                Your Neighborhood{' '}
+                <span className="text-[#FF6B6B]">Pet Store.</span>
               </h1>
               <p className="mt-4 text-sm sm:text-base text-[#555] font-medium leading-relaxed max-w-xl">
-                Cage-free, one-on-one grooming for every breed and size in Bengaluru.
-                Pick a package—transparent pricing, no hidden add-ons.
+                Self-service bathing, nail trimming, dog food and treats, cat products, bakery treats,
+                supplements, toys, and apparel — serving pets and their owners since 1999.
               </p>
             </div>
             <div className="flex flex-wrap gap-2">
@@ -46,7 +46,7 @@ export default function StorePage() {
               <div className="relative aspect-[4/5] sm:aspect-[4/4.4] w-full overflow-hidden bg-[#E9ECEF]">
                 <img
                   src={pexelsUrl(service.images.main, 800, 1000)}
-                  alt={`${service.name} — ${service.tag} grooming at Pet Aura`}
+                  alt={`${service.name} — ${service.tag} at Doggie Dips and Chips`}
                   loading="lazy"
                   decoding="async"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -122,18 +122,18 @@ export default function StorePage() {
         <div className="mt-12 sm:mt-16 rounded-[1.75rem] sm:rounded-[2.5rem] bg-[#1A1A1A] p-6 sm:p-10 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
           <div>
             <h3 className="font-['Outfit'] text-2xl sm:text-3xl font-black text-white leading-tight">
-              Not sure which package fits your pet?
+              Need help finding something?
             </h3>
             <p className="text-white/60 text-sm mt-2 font-medium">
-              Talk to our stylists and we&apos;ll recommend the perfect groom.
+              Our staff is happy to help you choose the right food, treats, or supplies.
             </p>
           </div>
           <a
-            href="tel:+918618406311"
+            href="tel:+19704611109"
             className="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-[#FF6B6B] hover:bg-[#ff5252] text-white font-black text-sm uppercase tracking-wider shadow-[0_10px_30px_rgba(255,107,107,0.4)] hover:scale-[1.02] transition-all no-underline whitespace-nowrap"
           >
             <Phone size={18} />
-            +91 861 840 6311
+            +1 970 461 1109
           </a>
         </div>
       </main>

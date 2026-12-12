@@ -14,44 +14,44 @@ const features = [
   {
     icon: Home,
     color: '#FF6B6B',
-    title: 'Comfort of Home',
+    title: 'Self-Service Bathing',
     description:
-      'Stress-free grooming in a familiar environment—no travel, no cage anxiety, just a calm, happy pet.',
+      'Electronic elevator tubs, shampoo, conditioner, brushes, towels, and force-air dryers — $20 per pet, walk-in welcome.',
   },
   {
     icon: Award,
     color: '#E8A823',
-    title: 'Certified Stylists',
+    title: 'Nail Trimming',
     description:
-      'Trained pet professionals who pair breed-specific styling skill with gentle, patient handling.',
+      'Professional nail trimming twice a week by a groomer — Tuesday evenings and Thursday afternoons, no appointment needed.',
   },
   {
     icon: Heart,
     color: '#2EB8AF',
-    title: '1-on-1 Attention',
+    title: 'Dog Food & Treats',
     description:
-      'Zero crowded salons or noisy waiting pens—your companion gets dedicated care from start to finish.',
+      'Dry, canned, freeze-dried, dehydrated, and raw food — all free of corn, wheat, soy, and animal by-products.',
   },
   {
     icon: Clock,
     color: '#1A1A1A',
-    title: 'Time-Saving Convenience',
+    title: 'In-House Bakery',
     description:
-      'Flexible scheduling across Bengaluru that works around your routine, making grooming effortless.',
+      'Fresh baked dog treats with human-grade ingredients — nine standard flavors plus holiday treats and birthday cakes.',
   },
   {
     icon: ShieldCheck,
     color: '#2EB8AF',
-    title: 'Health & Hygiene First',
+    title: 'Cat Products',
     description:
-      'Hypoallergenic shampoos, sanitized tools, and thorough ear, eye, and paw care for total wellness.',
+      'Cat food, treats, litter, and toys for kittens, seniors, and cats with food allergies.',
   },
   {
     icon: Sparkles,
     color: '#FF6B6B',
-    title: 'Care That Glows',
+    title: 'Supplements, Toys & Apparel',
     description:
-      'More than a trim—a soothing spa ritual that leaves coats silky, fresh, and radiantly healthy.',
+      'Joint, gut, skin, and coat supplements plus toys and apparel for your pet — special order available with no extra charge.',
   },
 ]
 
@@ -63,16 +63,16 @@ export default function AboutUsSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-14 md:mb-16">
           <div className="lg:col-span-7 text-center lg:text-left">
             <span className="inline-block px-4 py-1.5 bg-[#FF6B6B]/10 text-[#FF6B6B] font-black text-[11px] tracking-[3px] rounded-full uppercase mb-5">
-              About Pet Aura
+              About Doggie Dips and Chips
             </span>
             <h2 className="font-['Outfit'] text-4xl sm:text-5xl lg:text-6xl font-black text-[#1A1A1A] leading-[0.98] tracking-tight uppercase mb-5">
-              Pampering Pets with{' '}
-              <span className="text-[#FF6B6B]">Passion</span> &amp; Style
+              Serving Pets and Their{' '}
+              <span className="text-[#FF6B6B]">Owners</span> Since 1999
             </h2>
             <p className="text-base sm:text-lg text-[#555] leading-relaxed max-w-2xl mx-auto lg:mx-0 font-medium">
-              At Pet Aura, grooming is more than a haircut—it&apos;s a calm spa ritual for
-              your best friend. Using hypoallergenic formulas and gentle handling, our
-              Bengaluru stylists help every breed look and feel extraordinary.
+              Doggie Dips and Chips is your neighborhood pet store in Loveland, CO.
+              We offer self-service bathing, nail trimming, dog food and treats, cat
+              products, bakery treats, toys, and apparel — all under one roof.
             </p>
           </div>
 
@@ -85,10 +85,10 @@ export default function AboutUsSection() {
                 </div>
                 <div>
                   <h3 className="font-['Outfit'] text-xl font-black mb-1">
-                    Wellbeing-First Philosophy
+                    Locally Owned Since 1999
                   </h3>
                   <p className="text-sm text-white/65 leading-relaxed font-medium">
-                    Every session puts comfort, skin health, and trust ahead of speed.
+                    Serving pets and their owners in Loveland, Colorado for over 25 years.
                   </p>
                 </div>
               </div>
@@ -96,19 +96,19 @@ export default function AboutUsSection() {
                 <div>
                   <div className="font-['Outfit'] text-2xl font-black text-[#FFE66D]">100%</div>
                   <div className="text-[10px] font-bold uppercase tracking-wider text-white/50 mt-0.5">
-                    Cage-Free
+                    Walk-In Welcome
                   </div>
                 </div>
                 <div>
                   <div className="font-['Outfit'] text-2xl font-black text-[#4ECDC4]">1-on-1</div>
                   <div className="text-[10px] font-bold uppercase tracking-wider text-white/50 mt-0.5">
-                    Dedicated Care
+                    Locally Owned
                   </div>
                 </div>
                 <div>
                   <div className="font-['Outfit'] text-2xl font-black text-[#FF6B6B]">All</div>
                   <div className="text-[10px] font-bold uppercase tracking-wider text-white/50 mt-0.5">
-                    Breeds &amp; Sizes
+                    Since 1999
                   </div>
                 </div>
               </div>
@@ -155,7 +155,7 @@ export default function AboutUsSection() {
             }}
             className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-2xl bg-[#1A1A1A] hover:bg-[#FF6B6B] text-white font-black uppercase text-xs tracking-widest transition-all shadow-md no-underline"
           >
-            <span>Explore Grooming Packages</span>
+            <span>See Our Offerings</span>
             <ArrowRight size={15} />
           </a>
         </div>
